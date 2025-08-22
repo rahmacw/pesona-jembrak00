@@ -1,0 +1,440 @@
+/* ================= THEME & RESET ================= */
+:root {
+  --primary: #004aad;
+  --primary-dark: #00327a;
+  --accent: #3498db;
+  --text: #222;
+  --muted: #555;
+  --bg-start: #f6f9fc;
+  --bg-end: #e9f3ff;
+  --card: #ffffffcc; /* white with alpha */
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  padding: 0 24px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  transition: all 0.3s ease;
+
+  /* tata sejajar */
+  display: grid;
+  grid-template-columns: auto 1fr auto; /* kiri - tengah - kanan */
+  align-items: center;
+  gap: 16px;
+}
+
+.header.scrolled {
+  background: rgba(255, 255, 255, 0.92);
+  padding: 8px 20px;
+}
+
+/* Logo bulat */
+.logo-bulat {
+  margin-top: 10px;
+  margin-left: 25px;
+  width: 70px; /* ukuran logo */
+  height: 70px;
+  object-fit: cover; /* biar gambar gak gepeng */
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  color: black;
+}
+
+.logo-bulat:hover {
+  transform: scale(1.1); /* efek hover */
+}
+
+/* Judul header di tengah */
+.header h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: 0.5px;
+  text-align: right;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* Search box kanan */
+.search-section {
+  max-width: 300px;
+  position: relative;
+   margin-right: 40px;
+}
+.search-section input {
+  width: 100%;
+  height: 38px;
+  padding: 8px 40px 8px 36px;
+  border: 1px solid #cfd8ea;
+  border-radius: 10px;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.9);
+  outline: none;
+  transition: all 0.25s ease;
+}
+.search-section input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(0, 74, 173, 0.15);
+  background: #fff;
+}
+.search-section::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  opacity: 0.6;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%23688dbf' stroke-width='2' viewBox='0 0 24 24'><circle cx='11' cy='11' r='8'/><path d='M21 21l-4.3-4.3'/></svg>")
+    center/contain no-repeat;
+  pointer-events: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .header {
+    grid-template-columns: 1fr; /* jadi 1 kolom di HP */
+    text-align: center;
+  }
+  .header h1 {
+    order: -1; /* judul tetap di atas */
+    margin-bottom: 6px;
+  }
+  .nav-extra {
+    justify-content: center;
+  }
+  .search-section {
+    max-width: 100%;
+  }
+}
+
+/* ================= MAIN ================= */
+.detail-page {
+  max-width: 1200px;
+  margin: 120px auto 60px; /* beri ruang untuk header fixed */
+  padding: 0 20px;
+}
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.section-subtitle {
+  text-align: center;
+  font-size: 1rem;
+  margin-bottom: 40px;
+  color: var(--muted);
+}
+
+/* ================= CARD LIST ================= */
+.detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.detail-card {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transform: translateY(30px);
+  opacity: 0;
+  transition: transform 0.7s ease, opacity 0.7s ease, box-shadow 0.3s ease;
+}
+.detail-card.animated {
+  transform: translateY(0);
+  opacity: 1;
+}
+.detail-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== MEDIA (foto utama) ===== */
+.detail-card .media {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  padding: 8px;
+  background: #fff;
+}
+.detail-card .media img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.4s ease, box-shadow 0.3s ease, filter 0.25s ease;
+}
+.detail-card .media img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.05);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== TOMBOL & GALERI MINI ===== */
+.btn-gallery {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 6px auto 0;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-gallery:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 74, 173, 0.35);
+}
+.gallery-mini {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 10px;
+  background: #f8faff;
+  border-radius: 12px;
+  margin: 0 auto;
+  padding: 0 12px;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.5s ease, opacity 0.4s ease, padding 0.3s ease,
+    margin 0.3s ease;
+  width: calc(100% - 16px);
+}
+.gallery-mini.open {
+  max-height: 600px;
+  opacity: 1;
+  margin: 12px auto 0;
+  padding: 12px;
+}
+.gallery-mini img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.25s ease;
+  cursor: pointer;
+}
+.gallery-mini img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== KONTEN DALAM CARD ===== */
+.content {
+  padding: 18px 22px 24px;
+}
+.content h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--primary);
+}
+.chips {
+  margin-bottom: 12px;
+}
+.chip {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  background: #e6f0ff;
+  color: var(--primary);
+  border-radius: 50px;
+  margin: 0 5px 5px 0;
+  transition: all 0.3s ease;
+}
+.chip:hover {
+  background: var(--primary);
+  color: #fff;
+}
+.content p {
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+  color: #444;
+}
+
+/* ===== Grup tombol aksi (Kontak/Lokasi) ===== */
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.action-btn {
+  flex: 1;
+  padding: 12px 18px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+  transition: background 0.3s, transform 0.2s, box-shadow 0.2s;
+}
+.action-btn:hover {
+  background: #2980b9;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(52, 152, 219, 0.35);
+}
+
+/* Kontak & Map (default hidden, animasi halus saat ditampilkan via JS) */
+.contact-container,
+.map-container {
+  display: none;
+  margin-top: 12px;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* ================= BUTTON BACK ================= */
+.btn-back {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 22px;
+  border-radius: 30px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.95rem;
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: 0 5px 15px rgba(0, 74, 173, 0.3);
+  transition: all 0.3s ease;
+}
+.btn-back:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 74, 173, 0.45);
+}
+
+/* ================= SCROLL TO TOP ================= */
+#scrollToTop {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  padding: 14px;
+  font-size: 1.2rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 6px 15px rgba(0, 74, 173, 0.4);
+  transition: all 0.4s ease;
+  z-index: 900;
+}
+#scrollToTop.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+#scrollToTop:hover {
+  background: var(--primary-dark);
+  transform: translateY(-4px);
+}
+
+/* ================= ANIMATIONS (IO) ================= */
+[data-animate="fade-up"] {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+[data-animate="fade-up"].animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+[data-animate="fade-left"] {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: all 0.8s ease;
+}
+[data-animate="fade-left"].animated {
+  opacity: 1;
+  transform: translateX(0);
+}
+[data-animate="fade-right"] {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: all 0.8s ease;
+}
+[data-animate="fade-right"].animated {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ================= UTILITIES ================= */
+/* jika Anda ingin menyembunyikan card dengan class, alternatif selain inline style */
+.is-hidden {
+  display: none !important;
+}
+.detail-card[hidden] {
+  display: none !important;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 1.4rem;
+  }
+  .detail-page {
+    margin: 118px auto 50px;
+  }
+  .detail-card .media img {
+    height: 170px;
+  }
+}
+@media (max-width: 480px) {
+  .search-section input {
+    height: 44px;
+    font-size: 15px;
+  }
+  .content h3 {
+    font-size: 1.25rem;
+  }
+}

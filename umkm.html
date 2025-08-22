@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UMKM - Pesona Jembrak</title>
+    <link rel="stylesheet" href="umkm.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="home-container">
+        <img src="images/logo/logobiru.png" alt="Logo" class="logo-bulat" />
+      </a>
+      <h1>UMKM DESA JEMBRAK</h1>
+      <section class="search-section">
+        <input
+          type="text"
+          id="searchUMKM"
+          placeholder="Cari umkm..."
+          onkeyup="searchUMKM()"
+        />
+      </section>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="detail-page">
+      <h2 class="section-title" data-animate="fade-up">Produk UMKM Unggulan</h2>
+      <p class="section-subtitle" data-animate="fade-up">
+        UMKM Desa Jembrak menghadirkan berbagai produk unggulan hasil karya
+        masyarakat lokal, mulai dari kuliner tradisional, camilan inovatif,
+        hingga olahan minuman segar. Setiap produk dibuat dengan bahan pilihan,
+        proses higienis, serta sentuhan kearifan lokal. Dengan membeli produk
+        UMKM, Anda ikut mendukung perekonomian desa dan melestarikan tradisi
+        yang diwariskan turun-temurun.
+      </p>
+
+      <section class="detail-list" id="UMKMList">
+        <!-- Card 1 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/umkm/pabriktahu/01.jpg"
+              alt="Pabrik Tahu 01"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/umkm/pabriktahu/02.jpg"
+              alt="Pabrik Tahu 02"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/umkm/pabriktahu/03.jpg"
+              alt="Pabrik Tahu 03"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/umkm/pabriktahu/04.jpg"
+              alt="Pabrik Tahu 04"
+            />
+            <img
+              src="images/menu/umkm/pabriktahu/05.jpg"
+              alt="Pabrik Tahu 05"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Pabrik Tahu Artha Kun Anta</h3>
+            <div class="chips">
+              <span class="chip">Produk Olahan</span>
+              <span class="chip">Makanan Tradisional</span>
+              <span class="chip">Higienis</span>
+              <span class="chip">UMKM Desa</span>
+            </div>
+            <p>
+              Didirikan sejak tahun 2021, pabrik tahu kami hadir sebagai pelaku
+              UMKM lokal yang berkomitmen menghadirkan produk tahu segar
+              berkualitas tinggi. Menggunakan kedelai impor dari China yang
+              dikirim setiap minggu, kami mampu memproduksi 5–7 kuintal tahu
+              setiap harinya. Dibantu oleh tim yang terdiri dari 8 karyawan
+              laki-laki dan 3 perempuan, proses produksi berlangsung secara
+              higienis dan efisien. Pabrik Tahu Artha Kun Anta memproduksi
+              berbagai jenis tahu seperti: • Tahu pong • Tahu sayur • Tahu asin
+              • Tahu bakso Tak hanya berorientasi pada hasil, kami juga
+              memanfaatkan limbah produksi secara bijak. Ampas tahu dimanfaatkan
+              sebagai pakan ternak, sementara air sisa produksi dimanfaatkan
+              untuk perairan sawah, wujud nyata usaha yang ramah lingkungan.
+              Produk kami telah tersebar di berbagai pasar pagi di Kabupaten
+              Semarang dan Kota Salatiga, menjangkau pelanggan setia setiap
+              harinya. Kami percaya bahwa tahu bukan sekadar makanan, tetapi
+              bagian dari tradisi, gizi, dan inovasi.
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.437920339665!2d110.5353485!3d-7.3045982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a77df48bdb5e7%3A0xa893365db92bda79!2sPabrik%20tahu%20higienis%20Salatiga%20arta%20kun%20anta!5e0!3m2!1sid!2sid!4v1755863642692!5m2!1sid!2sid"
+                width="1115"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/umkm/keripikbungatiyem/01.jpg"
+              alt="Keripik Ibu Ngatiyem 01"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/umkm/keripikbungatiyem/02.jpg"
+              alt="Keripik Ibu Ngatiyem 02"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/umkm/keripikbungatiyem/03.jpg"
+              alt="TKeripik Ibu Ngatiyem 03"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/umkm/keripikbungatiyem/04.jpg"
+              alt="Keripik Ibu Ngatiyem 04"
+            />
+            <img
+              src="images/menu/umkm/keripikbungatiyem/05.jpg"
+              alt="Keripik Ibu Ngatiyem 05"
+            />
+            <img
+              src="images/menu/umkm/keripikbungatiyem/06.jpg"
+              alt="Keripik Ibu Ngatiyem 06"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Keripik Ibu Ngatiyem</h3>
+            <div class="chips">
+              <span class="chip">Camilan</span>
+              <span class="chip">Makanan Ringan</span>
+              <span class="chip">Tanpa Pengawet</span>
+              <span class="chip">UMKM Desa</span>
+            </div>
+            <p>
+              Berdiri sejak tahun 2020, Keripik Ibu Ngatiyem merupakan UMKM
+              rumahan yang berdedikasi menghadirkan camilan tradisional khas
+              Indonesia dengan rasa yang autentik dan kualitas yang konsisten.
+              Berlokasi di desa yang kaya akan potensi pangan lokal, usaha ini
+              dijalankan oleh Ibu Ngatiyem bersama 2 karyawan yang cekatan.
+              Setiap hari, proses produksi dimulai sejak pukul 07.00 hingga
+              17.00, dilakukan secara manual namun higienis, menggunakan bahan
+              baku pilihan dan tanpa bahan pengawet. Kami percaya, rasa lezat
+              berawal dari proses yang jujur dan telaten. Produk Unggulan Kami:
+              ✅ Keripik Talas – Rp32.000/kg ✅ Rambak Tahu – Rp32.000/kg ✅
+              Keripik Pisang – Rp35.000/kg ✅ Keripik Tempe Sagu – Rp50.000/kg
+              Tak hanya dipasarkan di sekitar wilayah Pasar Glawan, Semowo, dan
+              Salatiga, produk kami juga telah menembus pasar luar negeri
+              seperti Hongkong berkat kelezatannya yang tak lekang oleh waktu.
+              Kenapa Pilih Keripik Ibu Ngatiyem? - Rasanya gurih, kriuknya tahan
+              lama - Cocok untuk camilan santai maupun oleh-oleh - Harga
+              terjangkau, kualitas tidak diragukan - Diproses dengan cinta dari
+              dapur rumahan ke lidah pelanggan Kami terus berinovasi agar produk
+              keripik lokal semakin dikenal luas, sekaligus mendorong
+              pemberdayaan ekonomi desa melalui produk UMKM. Dukung produk
+              lokal, karena dari desa bisa menembus dunia!
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.436527630435!2d110.5267985!3d-7.304755500000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a77c6e9c9f3f1%3A0x5a01f8a555d6cba9!2sUMKM%20Kripik%20Ibu%20Ngatiyem!5e0!3m2!1sid!2sid!4v1755863903297!5m2!1sid!2sid"
+                width="1115"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/umkm/sususapimurnipaknaryo/01.jpg"
+              alt="Susu Sapi Murni Pak Naryo 01"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/umkm/sususapimurnipaknaryo/02.jpg"
+              alt="Susu Sapi Murni Pak Naryo 02"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/umkm/sususapimurnipaknaryo/03.jpg"
+              alt="Susu Sapi Murni Pak Naryo 03"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/umkm/sususapimurnipaknaryo/04.jpg"
+              alt="Susu Sapi Murni Pak Naryo 04"
+            />
+            <img
+              src="images/menu/umkm/sususapimurnipaknaryo/05.jpg"
+              alt="Susu Sapi Murni Pak Naryo 05"
+            />
+            <img
+              src="images/menu/umkm/sususapimurnipaknaryo/06.jpg"
+              alt="Susu Sapi Murni Pak Naryo 06"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Susu Sapi Murni Pak Naryo</h3>
+            <div class="chips">
+              <span class="chip">Minuman</span>
+              <span class="chip">Produk Segar</span>
+              <span class="chip">Sehat Alami</span>
+              <span class="chip">UMKM Desa</span>
+            </div>
+            <p>
+              Usaha susu sapi murni milik Pak Naryo telah menjadi sumber pasokan
+              susu segar bagi warga desa dan pabrik-pabrik besar di sekitarnya.
+              Mengandalkan hasil perahan langsung dari peternakan sendiri, susu
+              yang dihasilkan belum melalui proses pengolahan, sehingga kualitas
+              dan kesegarannya tetap terjaga. Susu murni langsung dari
+              peternakan, tanpa tambahan bahan kimia atau pengawet. Dipasarkan
+              secara lokal di lingkungan desa, serta dikirim ke berbagai pabrik
+              besar untuk diolah lebih lanjut. Banyak warga sekitar yang
+              langsung mengambil sendiri ke peternakan, karena sudah percaya
+              pada kualitas dan kesegarannya. Meskipun dijalankan dengan sumber
+              daya terbatas — hanya 1 karyawan yang bertugas memberi makan dan
+              membersihkan kandang — seluruh proses selebihnya diurus langsung
+              oleh Pak Naryo sendiri. Komitmen dan ketelatenan inilah yang
+              menjadikan usaha ini bertahan lebih dari dua dekade. Susu Murni,
+              Kualitas Terjaga, Langsung dari Tangan Peternak. Dukung usaha
+              lokal, konsumsi susu yang sehat dan alami!
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.203116235522!2d110.393!3d-7.515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMzAnNTQuMCJTIDExMMKwMjMnMzQuMCJF!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/umkm/keripikpencok/01.jpg"
+              alt="Keripik Pencok 01"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/umkm/keripikpencok/02.jpg"
+              alt="Keripik Pencok 02"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/umkm/keripikpencok/03.jpg"
+              alt="Keripik Pencok 03"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/umkm/keripikpencok/04.jpg"
+              alt="Keripik Pencok 04"
+            />
+            <img
+              src="images/menu/umkm/keripikpencok/05.jpg"
+              alt="Keripik Pencok 05"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Keripik Pencok</h3>
+            <div class="chips">
+              <span class="chip">Camilan</span>
+              <span class="chip">Produk Lokal</span>
+              <span class="chip">Harga Terjangkau</span>
+              <span class="chip">UMKM Desa</span>
+            </div>
+            <p>
+              Sejak tahun 2020, UMKM Keripik Pencok hadir sebagai salah satu
+              camilan favorit warga sekitar Desa Jembrak dan Desa Glawan. Dibuat
+              dari bahan utama ubi jalar pilihan, keripik ini diolah secara
+              tradisional dengan cita rasa khas dan renyah. Dua varian rasa yang
+              selalu jadi favorit: - Rasa Original — gurih alami dari ubi jalar
+              yang digoreng garing - Rasa Pedas — cocok bagi pecinta sensasi
+              kriuk dengan rasa yang nendang Setiap bungkus dijual dengan harga
+              Rp2.000 saja, cocok untuk camilan ringan, teman belajar, ataupun
+              suguhan sederhana di rumah. Produksi dilakukan langsung di hari
+              pemasaran, agar pelanggan selalu mendapatkan keripik dalam kondisi
+              segar dan renyah. 📦 Produksi harian: ± 40 bungkus, bisa lebih
+              sesuai pesanan 📍 Pemasaran: terbatas di pasar pagi, terutama
+              sekitar Desa Jembrak & Desa Glawan Kenapa Pilih Keripik Pencok? ✔️
+              Bahan alami tanpa pengawet ✔️ Proses rumahan yang higienis dan
+              segar setiap hari ✔️ Harga merakyat, rasa tetap juara ✔️ Mendukung
+              UMKM lokal & pemberdayaan ekonomi desa Dari desa untuk semua —
+              camilan sederhana yang menyatukan rasa dan tradisi. Yuk, rasakan
+              kriuk khas desa yang bikin nagih!
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.439219171296!2d110.527698!3d-7.304451499999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a77307beb42c3%3A0xdea1b7c3e7b32ff4!2sKripik%20Pencok%20dan%20Snack%20Ibu%20Nur%20Ainiyah!5e0!3m2!1sid!2sid!4v1755864058147!5m2!1sid!2sid"
+                width="1115"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div style="text-align: center; margin-top: 10px">
+        <a
+          href="index.html"
+          class="btn-back"
+          aria-label="Kembali ke halaman utama"
+          >← Kembali</a
+        >
+      </div>
+    </main>
+
+    <!-- Scroll to top -->
+    <button id="scrollToTop" aria-label="Kembali ke atas">↑</button>
+    <script src="umkm.js"></script>
+  </body>
+</html>

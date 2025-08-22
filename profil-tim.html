@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Tim</title>
+    <style>
+      /* ========== RESET & DASAR ========== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #f6f9fc, #e9f3ff);
+        color: #333;
+        line-height: 1.6;
+        padding: 40px 20px;
+      }
+      h1 {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+        color: #2a5298;
+      }
+
+      /* ========== GRID TIM ========== */
+      .team-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 24px;
+        max-width: 1200px;
+        margin: auto;
+      }
+      .team-card {
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+        text-align: center;
+        padding: 20px;
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+        animation: fadeInUp 0.8s ease forwards;
+        opacity: 0;
+      }
+      .team-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+      }
+      .team-card img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 50%;
+        margin-bottom: 16px;
+        border: 4px solid #2a5298;
+        transition: transform 0.3s ease;
+      }
+      .team-card:hover img {
+        transform: scale(1.08);
+      }
+      .team-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 6px;
+        color: #2a5298;
+      }
+      .team-card p.role {
+        font-weight: bold;
+        color: #555;
+        margin-bottom: 10px;
+      }
+      .team-card p.desc {
+        font-size: 0.9rem;
+        color: #666;
+        margin-bottom: 16px;
+      }
+
+      /* ========== SOSIAL MEDIA ========== */
+      .social {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+      }
+      .social a {
+        display: inline-block;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: #2a5298;
+        color: #fff;
+        line-height: 34px;
+        text-align: center;
+        font-size: 16px;
+        transition: 0.3s;
+        text-decoration: none;
+      }
+      .social a:hover {
+        background: #1d3c7c;
+        transform: rotate(12deg);
+      }
+
+      /* ========== ANIMASI ========== */
+      @keyframes fadeInUp {
+        from {
+          transform: translateY(20px);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+      .team-card:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+      .team-card:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+      .team-card:nth-child(3) {
+        animation-delay: 0.3s;
+      }
+      .team-card:nth-child(4) {
+        animation-delay: 0.4s;
+      }
+      .team-card:nth-child(5) {
+        animation-delay: 0.5s;
+      }
+      .team-card:nth-child(6) {
+        animation-delay: 0.6s;
+      }
+      .team-card:nth-child(7) {
+        animation-delay: 0.7s;
+      }
+      .team-card:nth-child(8) {
+        animation-delay: 0.8s;
+      }
+      .team-card:nth-child(9) {
+        animation-delay: 0.9s;
+      }
+      .team-card:nth-child(10) {
+        animation-delay: 1s;
+      }
+      .team-card:nth-child(11) {
+        animation-delay: 1.1s;
+      }
+      .team-card:nth-child(12) {
+        animation-delay: 1.2s;
+      }
+    </style>
+    <!-- Ikon sosial media (Font Awesome) -->
+    <script
+      src="https://kit.fontawesome.com/your-kit-id.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <h1>Profil Tim Kami</h1>
+
+    <div class="team-container">
+      <!-- Ulangi untuk 12 orang -->
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=1" alt="Tim 1" />
+        <h3>Rahma Cahyarini</h3>
+        <p class="role">Project Manager</p>
+        <p class="desc">
+          Bertanggung jawab mengatur jalannya proyek agar sesuai rencana dan
+          target.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=2" alt="Tim 2" />
+        <h3>Retni Sriningsih</h3>
+        <p class="role">UI/UX Designer</p>
+        <p class="desc">
+          Mendesain tampilan antarmuka aplikasi agar menarik dan mudah
+          digunakan.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Tambahkan 10 anggota lagi -->
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=3" alt="Tim 3" />
+        <h3>Hagai</h3>
+        <p class="role">Front-End Developer</p>
+        <p class="desc">
+          Mengembangkan tampilan website dengan teknologi modern dan responsif.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=4" alt="Tim 4" />
+        <h3>Dian</h3>
+        <p class="role">Back-End Developer</p>
+        <p class="desc">
+          Bertugas pada logika, server, dan database aplikasi agar berjalan
+          optimal.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=5" alt="Tim 5" />
+        <h3>Rudi Tabudi</h3>
+        <p class="role">Mobile Developer</p>
+        <p class="desc">
+          Mengembangkan aplikasi mobile agar mudah digunakan oleh masyarakat.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=6" alt="Tim 6" />
+        <h3>Aisyah Nazzahra</h3>
+        <p class="role">Content Writer</p>
+        <p class="desc">
+          Membuat konten kreatif untuk promosi, dokumentasi, dan publikasi
+          proyek.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=7" alt="Tim 7" />
+        <h3>Budi Santoso</h3>
+        <p class="role">Data Analyst</p>
+        <p class="desc">
+          Menganalisis data yang diperoleh untuk mendukung pengambilan
+          keputusan.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=8" alt="Tim 8" />
+        <h3>Cacha Brot Brot</h3>
+        <p class="role">Quality Assurance</p>
+        <p class="desc">
+          Menjamin kualitas aplikasi dengan melakukan testing yang menyeluruh.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=9" alt="Tim 9" />
+        <h3>Andi</h3>
+        <p class="role">System Analyst</p>
+        <p class="desc">
+          Merancang kebutuhan sistem agar aplikasi sesuai dengan kebutuhan
+          pengguna.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=10" alt="Tim 10" />
+        <h3>Lina</h3>
+        <p class="role">Graphic Designer</p>
+        <p class="desc">
+          Membuat desain grafis yang menarik untuk branding dan promosi
+          aplikasi.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=11" alt="Tim 11" />
+        <h3>Rina</h3>
+        <p class="role">Marketing Specialist</p>
+        <p class="desc">
+          Mengelola strategi pemasaran agar aplikasi lebih dikenal masyarakat
+          luas.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <img src="https://i.pravatar.cc/150?img=12" alt="Tim 12" />
+        <h3>Fajar</h3>
+        <p class="role">Support Engineer</p>
+        <p class="desc">
+          Memberikan dukungan teknis dan solusi saat aplikasi menghadapi
+          masalah.
+        </p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kesenian - Pesona Jembrak</title>
+    <link rel="stylesheet" href="kesenian.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="home-container">
+        <img src="images/logo/logobiru.png" alt="Logo" class="logo-bulat" />
+      </a>
+      <h1>KESENIAN DESA JEMBRAK</h1>
+      <section class="search-section">
+        <input
+          type="text"
+          id="searchKesenian"
+          placeholder="Cari kesenian..."
+          onkeyup="searchKesenian()"
+        />
+      </section>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="detail-page">
+      <h2 class="section-title" data-animate="fade-up">Ragam Kesenian</h2>
+      <p class="section-subtitle" data-animate="fade-up">
+        Desa Jembrak memiliki kekayaan seni yang lahir dari perpaduan tradisi,
+        kreativitas, dan semangat masyarakatnya. Ragam kesenian di desa ini
+        tidak hanya menjadi hiburan, tetapi juga sarana pendidikan, pelestarian
+        budaya, serta perekat kebersamaan warga. Dari tarian tradisional, musik
+        pengiring, hingga pertunjukan kontemporer berbasis tradisi, semuanya
+        hadir untuk menjaga identitas budaya sekaligus memperkenalkannya ke
+        generasi muda.
+      </p>
+
+      <section class="detail-list" id="kesenianList">
+        <!-- Card 1 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/kesenian/ktrs/01.jpg"
+              alt="Tari tradisional 1"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/kesenian/ktrs/02.jpg"
+              alt="Tari tradisional 2"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/kesenian/ktrs/03.jpg"
+              alt="Tari tradisional 3"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img src="images/menu/kesenian/ktrs/04.jpg" alt="Galeri KTRS 1" />
+            <img src="images/menu/kesenian/ktrs/05.jpg" alt="Galeri KTRS 2" />
+            <img src="images/menu/kesenian/ktrs/06.jpg" alt="Galeri KTRS 3" />
+            <img src="images/menu/kesenian/ktrs/07.jpg" alt="Galeri KTRS 4" />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Kridha Turonggo Rekto Seto (KTRS)</h3>
+            <div class="chips">
+              <span class="chip">Jaranan</span>
+              <span class="chip">Tari Tradisional</span>
+              <span class="chip">Pemuda Karang Taruna</span>
+            </div>
+            <p>
+              Kridha Turonggo Rekto Seto (KTRS) merupakan salah satu kelompok
+              kesenian jaranan yang aktif di Desa Jembrak, tepatnya di Dusun
+              Grompol. Kesenian ini telah berdiri sejak tahun 2014 dan
+              digerakkan oleh pemuda-pemudi Karang Taruna setempat sebagai upaya
+              pelestarian budaya lokal. Latihan rutin dilaksanakan seminggu
+              sekali dengan melibatkan sejumlah pemain dan penabuh alat musik
+              tradisional. Iringan musik menggunakan seperangkat gamelan pelog
+              yang terdiri dari saron, gong, dan bonang, serta dikombinasikan
+              dengan unsur campursari. Selain berfungsi sebagai sarana hiburan,
+              KTRS juga menjadi wadah pembinaan generasi muda dan memperkuat
+              identitas budaya desa melalui berbagai penampilan dalam acara
+              adat, perayaan hari besar, maupun kegiatan desa lainnya.
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.203116235522!2d110.393!3d-7.515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMzAnNTQuMCJTIDExMMKwMjMnMzQuMCJF!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/kesenian/turonggosakti/01.jpg"
+              alt="Tari tradisional 1"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/kesenian/turonggosakti/02.jpg"
+              alt="Tari tradisional 2"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/kesenian/turonggosakti/03.jpg"
+              alt="Tari tradisional 3"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/kesenian/turonggosakti/04.jpg"
+              alt="Galeri KTRS 1"
+            />
+            <img
+              src="images/menu/kesenian/turonggosakti/05.jpg"
+              alt="Galeri KTRS 2"
+            />
+            <img
+              src="images/menu/kesenian/turonggosakti/06.jpg"
+              alt="Galeri KTRS 3"
+            />
+            <img
+              src="images/menu/kesenian/turonggosakti/07.jpg"
+              alt="Galeri KTRS 4"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Turonggo Sakti</h3>
+            <div class="chips">
+              <span class="chip">Jaranan Klasik</span>
+              <span class="chip">Musik Campursari</span>
+              <span class="chip">Pelestarian Budaya</span>
+            </div>
+            <p>
+              Kesenian Jaranan Parajuritan Klasik Turonggo Sakti merupakan salah
+              satu kesenian tradisional yang tumbuh dan berkembang secara
+              turun-temurun dalam lingkungan keluarga di Desa Jembrak, tepatnya
+              di Dusun Godegan. Kelompok ini telah resmi dibentuk dan dipimpin
+              oleh Bapak Suparno sejak tahun 1992. Dalam setiap pertunjukannya,
+              Turonggo Sakti membawakan tari jaranan dengan gerakan yang
+              merupakan hasil kreasi sendiri, dipadukan dengan lagu-lagu langgam
+              klasik, campursari, hingga lagu anak-anak sebagai bentuk adaptasi
+              dan edukasi budaya. Iringan musik menggunakan laras pelog dengan
+              perpaduan instrumen tradisional seperti bonang, saron, gong,
+              kendang, serta alat musik modern seperti keyboard dan drum.
+              Turonggo Sakti aktif tampil dalam berbagai acara baik di dalam
+              maupun luar desa, dan menjadi bagian penting dalam pelestarian
+              serta pengembangan kesenian lokal di wilayah tersebut.
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.203116235522!2d110.393!3d-7.515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMzAnNTQuMCJTIDExMMKwMjMnMzQuMCJF!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/kesenian/rhsekartaji/01.jpg"
+              alt="Tari tradisional 1"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/kesenian/rhsekartaji/02.jpg"
+              alt="Tari tradisional 2"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/kesenian/rhsekartaji/03.jpg"
+              alt="Tari tradisional 3"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/kesenian/rhsekartaji/04.jpg"
+              alt="Galeri KTRS 1"
+            />
+            <img
+              src="images/menu/kesenian/rhsekartaji/05.jpg"
+              alt="Galeri KTRS 2"
+            />
+            <img
+              src="images/menu/kesenian/rhsekartaji/06.jpg"
+              alt="Galeri KTRS 3"
+            />
+            <img
+              src="images/menu/kesenian/rhsekartaji/07.jpg"
+              alt="Galeri KTRS 4"
+            />
+            <img
+              src="images/menu/kesenian/rhsekartaji/08.jpg"
+              alt="Galeri KTRS 4"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Sanggar Tari R.H Sekartaji</h3>
+            <div class="chips">
+              <span class="chip">Seni Tari</span>
+              <span class="chip">Pembinaan Anak</span>
+              <span class="chip">Tari Tradisional & Kreasi</span>
+            </div>
+            <p>
+              Sanggar Tari Rahayu Sekartaji merupakan wadah pembinaan seni tari
+              tradisional yang berdiri sejak tahun 2022 di Desa Jembrak. Sanggar
+              ini membina anak-anak usia 6 hingga 13 tahun dalam bidang tari
+              tradisi, tari klasik, dan tari kreasi, serta memiliki potensi
+              pengembangan seni teater meskipun belum dipraktikkan secara aktif.
+              Proses pembelajaran dilakukan secara langsung tanpa tahapan uji
+              materi awal, di mana siswa baru akan mengikuti materi sesuai
+              kelompok usia yang telah ditentukan. Kegiatan latihan rutin
+              dilaksanakan setiap hari Jumat dan Sabtu pukul 15.00–16.00 WIB.
+              Meskipun belum memiliki pencapaian khusus, sanggar ini secara
+              aktif berpartisipasi dalam berbagai event kampung dan kegiatan
+              desa, sebagai bentuk pelestarian budaya serta upaya menanamkan
+              kecintaan anak-anak terhadap seni tradisional sejak usia dini.
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.203116235522!2d110.393!3d-7.515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMzAnNTQuMCJTIDExMMKwMjMnMzQuMCJF!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/kesenian/drumblekmudoarum/01.jpg"
+              alt="Tari tradisional 1"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/kesenian/drumblekmudoarum/02.jpg"
+              alt="Tari tradisional 2"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/kesenian/drumblekmudoarum/03.jpg"
+              alt="Tari tradisional 3"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/kesenian/drumblekmudoarum/04.jpg"
+              alt="Galeri KTRS 1"
+            />
+            <img
+              src="images/menu/kesenian/drumblekmudoarum/05.jpg"
+              alt="Galeri KTRS 2"
+            />
+            <img
+              src="images/menu/kesenian/drumblekmudoarum/06.jpg"
+              alt="Galeri KTRS 3"
+            />
+            <img
+              src="images/menu/kesenian/drumblekmudoarum/07.jpg"
+              alt="Galeri KTRS 4"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Drumblek Mudo Arum</h3>
+            <div class="chips">
+              <span class="chip">Drumblek</span>
+              <span class="chip">Musik Kontemporer</span>
+              <span class="chip">Kearifan Lokal</span>
+            </div>
+            <p>
+              Kesenian Drumblek Mudo Arum, sebelumnya dikenal dengan nama
+              Klothekan Mudo Arum, merupakan kelompok kesenian yang berdiri pada
+              15 Juni 2018 berdasarkan SK Kesenian Kecamatan Pabelan, di bawah
+              kepemimpinan Bapak Sigit Setiawan (Pak Carik). Awalnya,
+              pertunjukan kelompok ini menggunakan alat musik tradisional Jawa
+              seperti gamelan dan kentongan dengan empat tipe variasi pukulan
+              yang khas. Mereka aktif tampil dalam berbagai kegiatan desa
+              seperti merti desa, kirab budaya, dan acara KKN selama periode
+              2018–2019. Namun, kegiatan kesenian sempat vakum sejak 2020 akibat
+              pandemi COVID-19. Pada Juni 2023, kelompok ini diaktifkan kembali
+              dengan konsep baru berbentuk pertunjukan drumblek. Sejak saat itu,
+              Drumblek Mudo Arum aktif mengikuti berbagai kegiatan seni dan
+              budaya, seperti Merti Desa Jembrak, Festival Kesenian Desa Semowo
+              (2023–2024), Drumblek for Charity di Desa Sumberejo, Kirab Budaya
+              Kabupaten Semarang di Ambarawa, Merti Desa Karanggondang 2024,
+              acara perpisahan Abdi Desa UNNES, hingga menjadi pengisi acara
+              dalam sosialisasi kebijakan media tradisional oleh DPRD Provinsi
+              Jawa Tengah serta Kirab Budaya di Pondok Pesantren Sunan Giri
+              Salatiga. Kelompok ini menjadi salah satu kekuatan baru dalam
+              pelestarian dan pengembangan kesenian kontemporer berbasis tradisi
+              di Desa Jembrak. 2
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.203116235522!2d110.393!3d-7.515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMzAnNTQuMCJTIDExMMKwMjMnMzQuMCJF!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid"
+                allowfullscreen=""
+                loading="lazy"
+              ></iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div style="text-align: center; margin-top: 10px">
+        <a
+          href="index.html"
+          class="btn-back"
+          aria-label="Kembali ke halaman utama"
+          >← Kembali</a
+        >
+      </div>
+    </main>
+
+    <!-- Scroll to top -->
+    <button id="scrollToTop" aria-label="Kembali ke atas">↑</button>
+    <script src="kesenian.js"></script>
+  </body>
+</html>

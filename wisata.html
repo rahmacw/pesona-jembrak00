@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wisata - Pesona Jembrak</title>
+    <link rel="stylesheet" href="wisata.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html" class="home-container">
+        <img src="images/logo/logobiru.png" alt="Logo" class="logo-bulat" />
+      </a>
+      <h1>WISATA DESA JEMBRAK</h1>
+      <section class="search-section">
+        <input
+          type="text"
+          id="searchWisata"
+          placeholder="Cari wisata..."
+          onkeyup="searchWisata()"
+        />
+      </section>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="detail-page">
+      <h2 class="section-title" data-animate="fade-up">Destinasi Wisata</h2>
+      <p class="section-subtitle" data-animate="fade-up">
+        Desa Jembrak menyuguhkan beragam destinasi wisata yang memadukan
+        keindahan alam pegunungan, kekayaan budaya, serta nilai sejarah yang
+        masih terjaga. Dari wisata alam yang menenangkan hingga wisata religi
+        yang penuh makna, setiap sudut desa menghadirkan pengalaman unik yang
+        tak hanya menyegarkan raga, tetapi juga memperkaya jiwa.
+      </p>
+
+      <section class="detail-list" id="wisataList">
+        <!-- Card 1 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/wisata/agrowisatagondang/01.jpg"
+              alt="Agrowisata Gondang 01"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/wisata/agrowisatagondang/02.jpg"
+              alt="Agrowisata Gondang 02"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/wisata/agrowisatagondang/03.jpg"
+              alt="TAgrowisata Gondang 03"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/wisata/agrowisatagondang/04.jpg"
+              alt="Agrowisata Gondang 04"
+            />
+            <img
+              src="images/menu/wisata/agrowisatagondang/05.jpg"
+              alt="Agrowisata Gondang 05"
+            />
+            <img
+              src="images/menu/wisata/agrowisatagondang/06.jpg"
+              alt="Agrowisata Gondang 06"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Agrowisata Gondang</h3>
+            <div class="chips">
+              <span class="chip">Wisata Alam</span>
+              <span class="chip">Agrowisata</span>
+              <span class="chip">UMKM Lokal</span>
+              <span class="chip">Keluarga</span>
+            </div>
+            <p>
+              Nikmati Pesona Wisata Gondang di Dusun Tegal Sari, Desa Jembrak,
+              Kabupaten Semarang! Terletak di tengah keindahan alam yang asri
+              dan udara segar pegunungan, Wisata Gondang merupakan destinasi
+              unggulan berbasis pemberdayaan masyarakat yang menghadirkan
+              beragam fasilitas menarik untuk semua kalangan. Dari kolam
+              pemancingan yang nyaman dan asri hingga berbagai produk UMKM lokal
+              yang unik dan autentik, Wisata Gondang siap memberikan pengalaman
+              rekreasi yang menyenangkan dan penuh makna. Sejak tahun 2015,
+              inisiatif para tokoh masyarakat setempat telah mengembangkan
+              kawasan ini menjadi pusat kegiatan pariwisata yang tidak hanya
+              menyegarkan jiwa, tapi juga menggerakkan perekonomian warga
+              melalui inovasi dan sinergi komunitas. Wisata Gondang adalah
+              pilihan tepat untuk menghabiskan waktu liburan bersama keluarga
+              dan sahabat, dengan suasana pedesaan yang damai dan ramah. Nikmati
+              aktivitas memancing yang menenangkan, jelajahi aneka kuliner
+              tradisional, dan dukung perkembangan produk-produk kreatif dari
+              pelaku UMKM lokal yang memikat hati. Jangan lewatkan kesempatan
+              untuk merasakan keaslian dan kehangatan desa yang terjaga,
+              sekaligus berkontribusi memberdayakan masyarakat sekitar. Ayo
+              kunjungi Wisata Gondang sekarang juga dan ciptakan kenangan
+              liburan yang tak terlupakan! Wisata Gondang – Liburan Nyaman,
+              Dekat, dan Berdaya!
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.3818076662747!2d110.5376675!3d-7.3109332!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a77ee9ef43373%3A0x85f2b8543a7f6693!2sKolam%20Renang%20Gondang!5e0!3m2!1sid!2sid!4v1755864254757!5m2!1sid!2sid"
+                width="1115"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="detail-card" data-animate="fade-up">
+          <div class="media" aria-hidden="true">
+            <!-- Foto utama (tampil pas seperti maumu) -->
+            <img
+              src="images/menu/wisata/makammbahjembrak/01.jpg"
+              alt="Makam Petilasan Mbah Jembrak 01"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/wisata/makammbahjembrak/02.jpg"
+              alt="Makam Petilasan Mbah Jembrak 02"
+              loading="lazy"
+            />
+            <img
+              src="images/menu/wisata/makammbahjembrak/03.webp"
+              alt="Makam Petilasan Mbah Jembrak 03"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Tombol & Galeri Mini -->
+          <button class="btn-gallery" type="button" aria-expanded="false">
+            Lihat Foto Selengkapnya
+          </button>
+          <div class="gallery-mini" aria-hidden="true">
+            <img
+              src="images/menu/wisata/makammbahjembrak/04.jpg"
+              alt="Makam Petilasan Mbah Jembrak 04"
+            />
+            <img
+              src="images/menu/wisata/makammbahjembrak/05.webp"
+              alt="Makam Petilasan Mbah Jembrak 05"
+            />
+            <img
+              src="images/menu/wisata/makammbahjembrak/06.webp"
+              alt="Makam Petilasan Mbah Jembrak 06"
+            />
+          </div>
+
+          <div class="content">
+            <h3 data-animate="fade-left">Makam Petilasan Mbah Jembrak</h3>
+            <div class="chips">
+              <span class="chip">Wisata Religi</span>
+              <span class="chip">Sejarah</span>
+              <span class="chip">Spiritual</span>
+              <span class="chip">Budaya Lokal</span>
+            </div>
+            <p>
+              Makam Petilasan Mbah Jembrak yang terletak di Dusun Godegan, Desa
+              Jembrak, Kabupaten Semarang, tepatnya di pojokan daerah Deketol,
+              merupakan situs sakral yang menyimpan nilai sejarah dan religius
+              tinggi bagi masyarakat setempat maupun peziarah dari berbagai
+              daerah. Tempat ini menjadi destinasi wisata religi penting yang
+              menawarkan suasana tenang dan penuh khidmat, cocok untuk berziarah
+              sekaligus menikmati keindahan alam pedesaan yang asri dan damai.
+              Jelajahi keheningan dan kekayaan budaya spiritual di Makam
+              Petilasan Mbah Jembrak, rasakan kedamaian serta menyelami jejak
+              leluhur yang dihormati warga lokal. Selain sebagai tempat ziarah,
+              lokasi ini juga ideal untuk refleksi diri dalam suasana alami yang
+              menyejukkan. Dukungan Anda terhadap wisata religi ini tidak hanya
+              memperkaya pengalaman spiritual, tetapi juga turut berkontribusi
+              dalam pelestarian budaya dan penguatan perekonomian masyarakat
+              sekitar, menjadikan kunjungan Anda penuh makna dan berkesan.
+            </p>
+
+            <!-- Tombol sejajar -->
+            <div class="button-group">
+              <button class="action-btn" onclick="toggleContact(this)">
+                📞 Hubungi Kontak
+              </button>
+              <button class="action-btn" onclick="toggleMap(this)">
+                📍 Lihat Lokasi
+              </button>
+            </div>
+
+            <!-- Kontak (awalnya tersembunyi) -->
+            <div class="contact-container">
+              <div class="contact-box">
+                <p>
+                  <strong>📍 Alamat:</strong> Desa Jembrak, Pabelan, Semarang
+                </p>
+                <p><strong>📞 Telepon:</strong> +62 812-3456-7890</p>
+                <p><strong>✉️ Email:</strong> info@jembrak.id</p>
+              </div>
+            </div>
+
+            <!-- Maps (awalnya tersembunyi) -->
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.340951860167!2d110.5235821!3d-7.315542299999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a77001a1db0e3%3A0x8546e222ae652088!2sMakam%20Mbah%20Jembrak!5e0!3m2!1sid!2sid!4v1755864321313!5m2!1sid!2sid"
+                width="1115"
+                height="250"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div style="text-align: center; margin-top: 10px">
+        <a
+          href="index.html"
+          class="btn-back"
+          aria-label="Kembali ke halaman utama"
+          >← Kembali</a
+        >
+      </div>
+    </main>
+
+    <!-- Scroll to top -->
+    <button id="scrollToTop" aria-label="Kembali ke atas">↑</button>
+    <script src="wisata.js"></script>
+  </body>
+</html>
